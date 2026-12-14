@@ -44,8 +44,8 @@ junit-unit.xml                 test_sensor_off_is_reported_as_absent_not_as_a_nu
 
 TR006 and TR009 are the point. A tag only says someone intended a test to cover a requirement.
 With `--junit`, medtrace reads the actual test results, so a requirement counts as verified only
-if its tests ran and passed in this build. A skipped test or a test that was never collected is
-a failure, not a pass. Parametrised tests count as passed only if every case passed.
+if its tests ran and succeeded in this build. medtrace treats a skipped test, or a test that was
+never collected, as missing evidence. A parametrised test needs every one of its cases to succeed.
 
 ## Use it
 
